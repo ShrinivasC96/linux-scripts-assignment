@@ -1,0 +1,6 @@
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script05.sh
+Enter the file name:- script1resp
+drwxrwxr-- 2 shree shree 4096 Sep 25 05:44 script1resp
+script1resp Owner has read, write and execute permission
+Group permissions for script1resp: rwx
+Group has read, write and execute permission

@@ -1,0 +1,240 @@
+Here's a comprehensive list of essential Linux commands along with their brief descriptions. This list can serve as a quick reference for revision.
+
+1. File and Directory Operations
+
+ls: List files and directories in the current directory.
+ls -l (long format), ls -a (include hidden files).
+
+cd: Change the directory.
+cd /path/to/directory, cd .. (up one level), cd ~ (home directory).
+
+pwd: Print working directory (show current directory path).
+
+mkdir: Make a new directory.
+mkdir directory_name.
+
+rmdir: Remove an empty directory.
+rmdir directory_name.
+
+rm: Remove files or directories.
+rm file_name, rm -r dir_name (recursive).
+
+touch: Create an empty file or update the timestamp of an existing file.
+touch file_name.
+
+cp: Copy files or directories.
+cp source destination, cp -r source_directory destination_directory.
+
+mv: Move or rename files and directories.
+mv old_name new_name, mv file_name /path/to/destination/.
+
+find: Search for files in a directory hierarchy.
+find /path/to/search -name 'filename'.
+
+2. File Permissions
+
+chmod: Change file permissions.
+chmod 755 file_name, chmod +x file_name (make file executable).
+
+chown: Change file owner and group.
+chown user:group file_name.
+
+chgrp: Change the group ownership of a file.
+chgrp group_name file_name.
+
+3. File Viewing and Editing
+
+cat: Display file contents.
+cat file_name.
+
+more: View file contents one page at a time.
+more file_name.
+
+less: View file contents with backward navigation.
+less file_name.
+
+head: Display the beginning of a file.
+head file_name, head -n 10 file_name (first 10 lines).
+
+tail: Display the end of a file.
+tail file_name, tail -n 10 file_name (last 10 lines).
+
+nano: Open file in the nano text editor.
+nano file_name.
+
+vi or vim: Open file in the vi/vim text editor.
+vi file_name.
+
+4. System Information
+
+uname: Show system information.
+uname -a (detailed info).
+
+top: Show real-time system resource usage (CPU, memory, etc.).
+
+htop: Interactive version of top (may need to be installed).
+
+df: Display disk space usage.
+df -h (human-readable).
+
+du: Estimate file space usage.
+du -sh directory_name (total size).
+
+free: Show memory usage.
+free -h (human-readable).
+
+uptime: Show how long the system has been running.
+
+ps: Show current running processes.
+ps aux (all processes).
+
+whoami: Show the current logged-in user.
+
+hostname: Show or set the system’s hostname.
+
+5. Networking
+
+ping: Check network connectivity to a host.
+ping google.com.
+
+ifconfig: Display network interfaces (older command, now replaced by ip in many systems).
+
+ip: Show or manipulate network interfaces.
+ip addr (show IP addresses), ip link (show interfaces).
+
+netstat: Show network connections, routing tables, interface statistics.
+netstat -tuln.
+
+traceroute: Trace the route packets take to a network host.
+traceroute google.com.
+
+curl: Transfer data from or to a server.
+curl http://example.com.
+
+wget: Download files from the internet.
+wget http://example.com/file.
+
+ss: Utility to investigate sockets (replacement for netstat).
+ss -tuln.
+
+6. Package Management
+
+Debian/Ubuntu (APT):
+
+apt-get: Install, upgrade, or remove packages.
+sudo apt-get install package_name, sudo apt-get update, sudo apt-get upgrade.
+
+apt-cache: Search package cache.
+apt-cache search package_name.
+
+Red Hat/CentOS (YUM/DNF):
+
+yum: Install, upgrade, or remove packages.
+sudo yum install package_name.
+
+dnf: Newer package manager, often used in CentOS 8 and Fedora.
+sudo dnf install package_name.
+
+rpm: Install, remove, or query RPM packages.
+rpm -i package.rpm, rpm -q package_name.
+
+7. Disk Operations
+
+fdisk: Partitioning tool (for MBR partitions).
+fdisk -l (list partitions).
+
+parted: Partitioning tool (for GPT and MBR).
+parted /dev/sda.
+
+mkfs: Create a filesystem.
+mkfs.ext4 /dev/sda1.
+
+mount: Mount a filesystem.
+mount /dev/sda1 /mnt.
+
+umount: Unmount a filesystem.
+umount /mnt.
+
+8. System Control and Process Management
+
+shutdown: Shut down the system.
+sudo shutdown now, sudo shutdown -h +10 (shutdown in 10 minutes).
+
+reboot: Reboot the system.
+sudo reboot.
+
+kill: Terminate a process by PID.
+kill PID, kill -9 PID (force kill).
+
+killall: Terminate processes by name.
+killall process_name.
+
+pkill: Terminate processes by name or other attributes.
+pkill -f 'process_name'.
+
+systemctl: Control the systemd system and service manager.
+systemctl start service_name, systemctl stop service_name, systemctl status.
+
+service: Manage services (older systems with SysV init).
+service service_name start, service service_name status.
+
+9. Archiving and Compression
+
+tar: Archive files.
+tar -cvf archive_name.tar directory_name, tar -xvf archive_name.tar (extract).
+
+gzip: Compress files using the gzip algorithm.
+gzip file_name.
+
+gunzip: Decompress .gz files.
+gunzip file_name.gz.
+
+zip: Create zip archives.
+zip archive_name.zip file1 file2.
+
+unzip: Extract zip archives.
+unzip archive_name.zip.
+
+10. Search and Text Processing
+
+grep: Search for patterns in files.
+grep 'pattern' file_name, grep -r 'pattern' /directory.
+
+sed: Stream editor for text manipulation.
+sed 's/old/new/' file_name.
+
+awk: Pattern scanning and processing language.
+awk '{print $1}' file_name (prints the first column).
+
+cut: Remove sections from each line of files.
+cut -d ' ' -f 1 file_name.
+
+sort: Sort lines of text.
+sort file_name.
+
+uniq: Report or omit repeated lines.
+uniq file_name.
+
+wc: Count lines, words, and characters.
+wc -l file_name (lines), wc -w file_name (words).
+
+11. User Management
+
+useradd: Add a new user.
+sudo useradd username.
+
+usermod: Modify user details.
+sudo usermod -aG group_name username.
+
+passwd: Change a user’s password.
+sudo passwd username.
+
+groupadd: Add a new group.
+sudo groupadd group_name.
+
+groups: Show groups a user is a part of.
+groups username.
+
+who: Show who is logged into the system.
+
+last: Show last login

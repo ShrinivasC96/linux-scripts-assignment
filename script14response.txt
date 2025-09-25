@@ -1,0 +1,5 @@
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script14.sh
+Enter the word you want to replace= Empire
+Enter the replacement word= Kingdom
+File exists: backup_data/dummy_data.txt
+The word Empire exists in the file.

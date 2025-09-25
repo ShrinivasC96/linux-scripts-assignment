@@ -1,0 +1,2 @@
+apple 5 red --> Matched pattern: apple
+pineapple 12 brown --> Matched pattern: apple

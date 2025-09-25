@@ -1,0 +1,2 @@
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ cat ~/task_log.txt
+Corn Job Task executed at Thu Sep 25 11:01:11 UTC 2025

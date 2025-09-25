@@ -1,0 +1,22 @@
+Method = 01
+
+#!/bin/bash
+
+user_name=$USER 
+datetime=$(TZ='Asia/Kolkata' date)
+
+echo "The user name is $user_name and the current date time is $datetime"
+
+Response= The user name is shree and the current date time is Thu Sep 25 05:49:57 Asia 2025
+
+Method = 02
+
+#!/bin/bash
+
+user_name=$USER 
+FORMAT="+%Y-%m-%d %H:%M:%S"
+datetime=$(TZ='Asia/Kolkata' date "$FORMAT")
+
+echo "The user name is $user_name and the current date time is $datetime"
+
+Response: The user name is shree and the current date time is 2025-09-25 11:23:21

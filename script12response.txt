@@ -1,0 +1,7 @@
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script12.sh
+Enter directory name you want to compressed:- script001resp
+script001resp/
+script001resp/file3.txt
+script001resp/file1.txt
+script001resp/file2.txt
+Backup completed: script001resp_backup_20250925_104800.tar.gz

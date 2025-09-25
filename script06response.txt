@@ -1,0 +1,9 @@
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script06.sh
+Enter first args:- 121
+Enter second args:- 121
+Both 121 and 121 ate equal...!
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script06.sh
+Enter first args:- 123
+Enter second args:- 121
+123 and 121 are not equal...!
+shree@DESKTOP-HEG54VR:~/linux-

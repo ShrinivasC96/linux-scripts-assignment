@@ -1,0 +1,11 @@
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script02.sh
+Enter the file name that you want to check:- script1resp
+script1resp is a directory
+
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script02.sh
+Enter the file name that you want to check:- script1resp/file1.txt
+script1resp/file1.txt is a requalr file
+
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script02.sh
+Enter the file name that you want to check:- file1.txt
+file1.txt exists but is not a regular file nor directory

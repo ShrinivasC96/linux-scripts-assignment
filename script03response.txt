@@ -1,0 +1,4 @@
+shree@DESKTOP-HEG54VR:~/linux-scripts-assignment$ ./script03.sh
+Enter the file name that you want to copy: script1resp/file1.txt
+Enter the destination path: script01response.txt
+script1resp/file1.txt copied to script01response.txt

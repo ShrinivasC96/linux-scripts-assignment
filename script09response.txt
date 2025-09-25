@@ -1,0 +1,20 @@
+ The disk usage information for all mounted filesystems are:- 
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         238G  215G   24G  91% /usr/lib/wsl/drivers
+/dev/sdd       1007G  3.4G  953G   1% /
+none            1.9G   96K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  480K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             238G  215G   24G  91% /mnt/c
+D:\             293G   74G  220G  26% /mnt/d
+E:\             444G  101G  344G  23% /mnt/e
+F:\             631M  551M   81M  88% /mnt/f
+H:\             196G  5.0G  191G   3% /mnt/h
+tmpfs           388M   20K  388M   1% /run/user/1000

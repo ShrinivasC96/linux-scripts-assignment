@@ -1,0 +1,6 @@
+Strinput: zip
+Filename: linux_command_list.txt
+zip: Create zip archives.
+zip archive_name.zip file1 file2.
+unzip: Extract zip archives.
+unzip archive_name.zip.

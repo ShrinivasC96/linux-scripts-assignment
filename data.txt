@@ -1,0 +1,10 @@
+apple 5 red
+banana 15 yellow
+cherry 8 pink
+grapes 20 green
+pineapple 12 brown
+orange 7 orange
+watermelon 25 green
+mango 10 yellow
+kiwi 30 brown
+pear 9 green

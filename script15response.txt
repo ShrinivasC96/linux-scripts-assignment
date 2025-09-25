@@ -1,0 +1,5 @@
+banana 15 yellow
+grapes 20 green
+pineapple 12 brown
+watermelon 25 green
+kiwi 30 brown
